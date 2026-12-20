@@ -12,28 +12,26 @@ I am a **Senior Software Engineer** with **10+ years of experience** designing e
 Currently focused on leading the architecture of AI-driven products and scaling SaaS solutions.
 
 ---
-### ⚡ Featured Agentic Architecture: Autonomous Pipeline Visualizer
+## ⚡ Featured Agentic Projects
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-cyan?style=for-the-badge&logo=react)](https://liliana99.github.io/agentic-pipeline-visualizer/)
-[![Framework](https://img.shields.io/badge/LangGraph-State_Machine-blue?style=for-the-badge)](https://github.com/Liliana99/agentic-pipeline-visualizer)
-[![Inference](https://img.shields.io/badge/Local_Serving-Ollama_(Metal_GPU)-purple?style=for-the-badge)](https://github.com/Liliana99/agentic-pipeline-visualizer)
-[![Persistence](https://img.shields.io/badge/Idempotent_Sink-Supabase-emerald?style=for-the-badge)](https://github.com/Liliana99/agentic-pipeline-visualizer)
+### 1. Autonomous Agentic Pipeline Visualizer
+![Live Demo](https://img.shields.io/badge/LIVE_DEMO-GITHUB_PAGES-00C896?style=for-the-badge) ![LangGraph](https://img.shields.io/badge/LANGGRAPH-STATE_MACHINE-1D4ED8?style=for-the-badge) ![Ollama](https://img.shields.io/badge/LOCAL_SERVING-OLLAMA_(METAL_GPU)-7C3AED?style=for-the-badge) ![Supabase](https://img.shields.io/badge/IDEMPOTENT_SINK-SUPABASE-22C55E?style=for-the-badge)
 
-> **[🚀 Explore Interactive Live Demo](https://liliana99.github.io/agentic-pipeline-visualizer/)** | **[📂 View Repository Code](https://github.com/Liliana99/agentic-pipeline-visualizer)**
+> 🔗 **[Explore Interactive Live Demo](#)** | **[View Repository Code](#)** *(reemplaza los `#` por tus enlaces actuales)*
 
-* **State-Driven Agentic Orchestration:** Finite State Machine (FSM) architecture engineered with LangGraph for asynchronous ingestion, dynamic routing, and self-correction reflection loops.
-* **Zero-Marginal-Cost Local Inference:** High-throughput local serving via Ollama on unified GPU (`llama3.2` + `minicpm-v`) with external NVMe offloading, extracting structured data at scale with $0 proprietary API overhead.
-* **Deterministic Guardrails (Pydantic):** Zero-hallucination persistence layer enforcing strict schema contracts and constraint verification before database mutations.
-* **Idempotent Event Sink:** Content fingerprinting for cross-session deduplication and ACID-compliant transactional commits into Supabase.
+- **State-Driven Orchestration:** FSM architecture built with **LangGraph** for asynchronous ingestion, dynamic routing, and self-correction loops.
+- **Zero-Marginal-Cost Local Inference:** Local serving via **Ollama** (`llama3.2` + `minicpm-v`) on unified GPU for structured extraction with no proprietary API overhead.
+- **Deterministic Guardrails & Idempotency:** Strict **Pydantic** schema contracts and content-fingerprinting deduplication before committing to **Supabase**.
 
-* **Idempotent Event Sink:** Content fingerprinting for cross-session deduplication and ACID-compliant transactional commits into Supabase.
+### 2. [Azure Foundry IT Support Agent](https://github.com/Liliana99/azure-foundry-it-support-agent)
+- Enterprise-managed IT support agent built with **Microsoft Azure AI Foundry**, Python SDK (`AIProjectClient`), **File Search** (`IT_Policy.txt`), and **Code Interpreter** (`system_performance.csv`).
+- Authenticated with `InteractiveBrowserCredential` (no hardcoded keys) and validated against both use cases and edge cases.
 
----
-* **Orquestación Basada en Estados:** Arquitectura de Máquina de Estados Finita (FSM) con LangGraph para ingesta asíncrona, enrutamiento dinámico y bucles de autocorrección (self-correction loops).
-* **Inferencia Local a Coste Cero:** Servida con Ollama en GPU local (`llama3.2` + `minicpm-v`) con pesos en SSD externo para extraer datos estructurados a escala sin facturas de APIs propietarias.
-* **Guardrails Deterministas (Pydantic):** Cero alucinaciones en base de datos; auditoría de contratos de esquema antes de persistir.
-* **Persistencia Idempotente:** Control de unicidad por fingerprinting y transacciones verificadas en Supabase.
+### 3. PisoMatch (`pisomatch.com`) — Hybrid Agentic Platform
+- Real-estate discovery platform combining local/cloud LLM calls, **LangGraph**, **Supabase**, and automated alerts.
 
+### 4. SecurOps Agent
+- Autonomous operational agent built with **Python, LangGraph** (`interrupt()` checkpointing), **FastAPI** webhooks, **Supabase**, and custom **`FastMCP`** servers.
 
 ---
 
