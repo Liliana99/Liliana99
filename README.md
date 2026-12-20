@@ -4,11 +4,11 @@
 
 ## 🚀 About Me
 
-I am a **Senior Software Engineer** specialized in:
-- 📱**Senior Software & AI Engineer | Agentic Systems (LangGraph) & RAG | End-to-End Product (Python & Flutter)**.
-- 🧠 Integration of Generative AI, RAG systems, and Vector Databases.
-- ⚙️ Building Autonomous Agents with **LangGraph, LangChain, and Supabase Edge Functions**.
-- ☁️ Serverless Cloud Architecture (**Supabase, Firebase, Google Cloud**).
+I am a **Senior Software Engineer** with **10+ years of experience** designing end-to-end software systems—now focused on **Agentic AI**.
+- 🤖 **Agentic AI & Orchestration:** Building stateful, reliable autonomous agents with **Python, LangGraph, LangChain, Microsoft Azure AI Foundry, FastMCP, Pydantic v2**, and **Supabase (`pgvector`)**.
+- 🧠 **RAG & Hybrid Architectures:** Integrating generative AI, vector databases, and hybrid local/cloud inference (**Ollama / LM Studio** + commercial APIs) to balance latency, privacy, and cost.
+- 📱 **Mobile & Cross-Platform Seniority (6+ yrs):** Architecting production apps in **Flutter & Dart** (Clean Architecture, BLoC/Cubit) for iOS, Android, Web, and Desktop.
+- 🏢 **Enterprise & Cloud Foundations:** Experience spanning custom desktop software and **ERP integrations via ODBC over distributed databases** (2 yrs) to modern serverless architectures (**Supabase, Firebase, Google Cloud**).
 Currently focused on leading the architecture of AI-driven products and scaling SaaS solutions.
 
 ---
