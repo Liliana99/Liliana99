@@ -17,7 +17,7 @@ Currently focused on leading the architecture of AI-driven products and scaling 
 ### 1. Autonomous Agentic Pipeline Visualizer
 ![Live Demo](https://img.shields.io/badge/LIVE_DEMO-GITHUB_PAGES-00C896?style=for-the-badge) ![LangGraph](https://img.shields.io/badge/LANGGRAPH-STATE_MACHINE-1D4ED8?style=for-the-badge) ![Ollama](https://img.shields.io/badge/LOCAL_SERVING-OLLAMA_(METAL_GPU)-7C3AED?style=for-the-badge) ![Supabase](https://img.shields.io/badge/IDEMPOTENT_SINK-SUPABASE-22C55E?style=for-the-badge)
 
-> 🔗 **[Explore Interactive Live Demo](#)** | **[View Repository Code](#)** *(https://github.com/Liliana99/agentic-pipeline-visualizer)*
+> **[🚀 Explore Interactive Live Demo](https://liliana99.github.io/agentic-pipeline-visualizer/)** | **[📂 View Repository Code](https://github.com/Liliana99/agentic-pipeline-visualizer)**
 
 - **State-Driven Orchestration:** FSM architecture built with **LangGraph** for asynchronous ingestion, dynamic routing, and self-correction loops.
 - **Zero-Marginal-Cost Local Inference:** Local serving via **Ollama** (`llama3.2` + `minicpm-v`) on unified GPU for structured extraction with no proprietary API overhead.
